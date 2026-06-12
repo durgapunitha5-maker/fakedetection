@@ -1,0 +1,6 @@
+venv/
+data/
+models/
+debug_frames/
+__pycache__/
+*.pyc
